@@ -1,0 +1,45 @@
+{
+  "name": "Kyles Pub",
+  "displayName": "Kyle's Pub",
+  "type": "Traditional Irish Pub",
+  "tagline": "A proper local. Pints, darts and a warm welcome.",
+  "address": "Eastland House, Malahide Road, Dublin, Ireland",
+  "neighbourhood": "Artane / Coolock area, Dublin",
+  "phone": "+353 1 848 1972",
+  "phoneDisplay": "01 848 1972",
+  "website": null,
+  "facebook": null,
+  "coordinates": { "lat": 53.3888643, "lng": -6.2009694 },
+  "rating": 4.2,
+  "reviewCount": 325,
+  "photoCount": 53,
+  "hours": {
+    "Monday": "10:00 – 23:30",
+    "Tuesday": "10:00 – 23:30",
+    "Wednesday": "10:00 – 23:30",
+    "Thursday": "10:00 – 23:30",
+    "Friday": "10:00 – 02:30",
+    "Saturday": "10:00 – 02:30",
+    "Sunday": "10:00 – 23:30"
+  },
+  "highlights": [
+    "Family-owned traditional Irish pub",
+    "Great pint of Guinness",
+    "Jukebox and beer garden to the rear",
+    "Darts board in the bar",
+    "Plenty of TVs for sports",
+    "Separate bar and lounge",
+    "Friendly bar staff, decent prices",
+    "Suitable for all group sizes; quiet enough to talk"
+  ],
+  "reviewQuotes": [
+    "Real local Irish pub, staff fantastic.",
+    "Great spot, good beer, decent prices.",
+    "One of few family owned pubs still around. Jukebox and beer garden to the rear accessed via a large lounge. Darts board in the bar. Plenty of TVs to catch up on sports.",
+    "Great pint of Guinness, gents toilets need a little TLC..."
+  ],
+  "priceRange": "€20 – €50 (from review mentions)",
+  "source": "Google Maps preview/place endpoint (place ID 0x48670e509266c371:0xfdf207950f1dee7e)",
+  "builtFromShortLink": "https://maps.app.goo.gl/KuiRtajajpJJTmmZ9",
+  "note": "建站主体：都柏林 Malahide Road 上的传统家庭经营爱尔兰酒吧。地图标 'Add website'（无官网），建站有价值。用户称'商店'，地图类别实为 Pub。风格走传统爱尔兰街区酒吧：深灰/红木/黄铜 + 奶油，衬线大标题，手机优先。"
+}

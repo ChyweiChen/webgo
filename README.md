@@ -12,6 +12,11 @@ Professional website builder landing site for small &amp; medium businesses, bui
 - **Showcase sites**:
   - `/ume-nail-studio/` — Ume Nail Studio website
   - `/ume_sec/` — Ume Studio website
+  - `/the-goblet-pub/` — The Goblet (traditional Irish pub) website
+  - `/pipers-corner/` — Pipers Corner (live music Irish pub) website
+  - `/hair-academy/` — Hair Academy website
+  - `/mcmahons-botanic/` — McMahons Botanic (pub) website
+  - `/kyles-pub/` — Kyles Pub (traditional Irish pub) website
 - **Health check**: `/healthz` returns `{"status": "ok"}`.
 
 ## Project structure
@@ -26,7 +31,12 @@ webgo/
 ├── templates/
 │   └── index.html         # Homepage template
 ├── ume_nail/              # Ume Nail Studio static site + assets
-└── ume_sec/               # Ume Studio static site + assets
+├── ume_sec/               # Ume Studio static site + assets
+├── the_goblet/            # The Goblet static site + assets
+├── pipers-corner/         # Pipers Corner static site + assets
+├── hair-academy/          # Hair Academy static site + assets
+├── mcmahons-botanic/      # McMahons Botanic static site + assets
+└── kyles-pub/             # Kyles Pub static site + assets
 ```
 
 ## Run locally (without Docker)

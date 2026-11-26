@@ -48,6 +48,12 @@ SHOWCASE_SITES = [
         "name": "McMahons Botanic",
         "tagline": "A botanic pub website",
     },
+    {
+        "slug": "kyles-pub",
+        "dir": "kyles-pub",
+        "name": "Kyles Pub",
+        "tagline": "A traditional Irish pub website",
+    },
 ]
 
 SITES_BY_SLUG = {site["slug"]: site for site in SHOWCASE_SITES}
